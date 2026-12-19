@@ -6,7 +6,7 @@
 
 <div align="center">
 
-# 🏍️ BAHULEYA MAHESH
+# BAHULEYA MAHESH
 
 ### AI / ML ENGINEER · DEVELOPER · RESEARCH ENTHUSIAST
 
