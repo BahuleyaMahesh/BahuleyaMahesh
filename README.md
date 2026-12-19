@@ -37,13 +37,12 @@ I'm **Bahuleya Mahesh**, a Computer Science Engineering undergraduate specializi
 
 I enjoy building intelligent systems, engineering practical solutions and exploring the intersection of AI, software development and research.
 
-- 🎓 B.E. Computer Science (AI & ML), RVCE — 2024–2028.
-- 🧠 Interested in Artificial Intelligence, Machine Learning, Deep Learning and LLMs.
-- 👁️ Exploring Computer Vision and healthcare technology.
-- 🤖 Building AI-powered applications, APIs and ML pipelines.
-- 🔬 Exploring Computational Genomics and Bioinformatics.
-- ⚙️ Interested in MLOps, backend engineering and scalable systems.
-- 🏍️ Outside the terminal: motorcycles, mountain roads and exploration.
+- B.E. Computer Science (AI & ML), RVCE — 2024–2028.
+- Interested in Artificial Intelligence, Machine Learning, Deep Learning and LLMs.
+- Exploring Computer Vision and healthcare technology.
+- Building AI-powered applications, APIs and ML pipelines.
+- Interested in MLOps, backend engineering and scalable systems.
+- Outside the terminal: motorcycles, mountain roads and exploration.
 
 **MY MANTRA:** Build things that work. Understand how they work. Make them better.
 
