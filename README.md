@@ -117,7 +117,7 @@ I enjoy building intelligent systems, engineering practical solutions and explor
 ![Bioinformatics](https://img.shields.io/badge/Bioinformatics-2E8B57?style=flat-square)
 ![RDKit](https://img.shields.io/badge/RDKit-276DC3?style=flat-square)
 
-`Binary Analysis` · `Malware Analysis` · `Cuckoo Sandbox` · `Computational Genomics` · `Molecular Docking` · `In-silico Screening` · `Healthcare Analytics`
+`Binary Analysis` · `Malware Analysis` · `Cuckoo Sandbox` · `Healthcare Analytics`
 
 ---
 
