@@ -154,7 +154,21 @@ I enjoy building intelligent systems, engineering practical solutions and explor
 
 ## 📡 CONNECT
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BahuleyaMahesh)
+<p align="center">
+
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:YOUR_EMAIL@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <a href="https://github.com/BahuleyaMahesh">
+    <img src="https://img.shields.io/badge/GitHub-Follow-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+
+</p>
 
 ### THE ROAD NEVER ENDS.
 
